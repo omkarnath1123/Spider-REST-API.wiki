@@ -1,5 +1,9 @@
 ### Welcome to the Spider-REST-API wiki!
 
+> :warning: :red_circle: Warning: I wrote this installation in my earlier days when I started working on servers. Please be aware that this article is NOT kept up-to-date, as I cannot catch up with all the changes in the frameworks, libraries, etc in my documentation. Please check the issues section of this repo to see some questions and their answers. 
+If you want to improve the repo, you can open a PR on my Github repository. Just add or re-write the parts that are too complicated. Please send me an email and I will merge and add you as an author. :) 
+Thanks a lot, keep learning and stay motivated :star:
+
 **First**, you need those few things:
 * A server running on a Linux distribution with root access (via SSH)
 * [Node.js](https://nodejs.org/en/)
