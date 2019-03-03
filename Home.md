@@ -2,6 +2,7 @@
 > I am hoping you have already gone through the installation phase.:pencil2:
 
 According to the current workflow, there are two types of routes: :heavy_exclamation_mark:
+> NOTE: ❌ POST PATCH and DELETE method is in development phase :bangbang:
 
 | Request Type 	|      TYPE      	|        if data found in DB       	|       data not found in DB       	|             after request is send             	|
 |:------------:	|:--------------:	|:--------------------------------:	|:--------------------------------:	|:---------------------------------------------:	|
