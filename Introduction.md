@@ -7,7 +7,7 @@ Thanks a lot, keep learning and stay motivated :star:
 **First**, you need those few things:
 * A server running on a Linux distribution with root access (via SSH)
 * [Node.js](https://nodejs.org/en/)
-* Express : npm install express
+* Express: npm install express
 * Database: **_MongoDB_**
 
 Previous knowledge required:
@@ -25,5 +25,6 @@ Software Required:
 * [Heroku](https://www.heroku.com/) platform to run node server
 * [m.lab](https://mlab.com/) stores your MongoDB Database upto 500mb
 * [Github](https://github.com/) which contain all your code
+* [Postman](https://www.getpostman.com/) to test API Develipment
 
-All Done !!! 👍  we are now good to go.. 
+All Done !!! 👍  we are now good to go... 
